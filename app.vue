@@ -1,3 +1,4 @@
 <template lang="pug">
-nuxt-page
+u-app
+  nuxt-page
 </template>

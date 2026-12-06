@@ -1,5 +1,3 @@
-import tailwindcss from "@tailwindcss/vite";
-
 export default defineNuxtConfig({
   app: {
     head: {
@@ -13,16 +11,7 @@ export default defineNuxtConfig({
     },
   },
   css: ["~/assets/main.css"],
-  vite: {
-    plugins: [tailwindcss()],
-  },
-  modules: [
-    "@nuxt/fonts",
-    "@nuxt/icon",
-    "@vueuse/nuxt",
-    "@nuxtjs/sitemap",
-    "nuxt-umami",
-  ],
+  modules: ["@nuxt/ui", "@vueuse/nuxt", "@nuxtjs/sitemap", "nuxt-umami"],
   fonts: {
     families: [
       {
@@ -32,6 +21,10 @@ export default defineNuxtConfig({
       },
     ],
   },
+  icon: {
+    // Bundle used icons into the client so they also work on static hosting (Render)
+    clientBundle: { scan: true },
+  },
   site: {
     url: "https://base64-viewer.alrico.dev",
   },
@@ -39,11 +32,5 @@ export default defineNuxtConfig({
     host: "https://stats.alrico.es",
     id: "7b46be40-d0ab-45b8-9889-d2b83d2be255",
     ignoreLocalhost: true,
-  },
-  icon: {
-    class: "icon",
-  },
-  nitro: {
-    preset: "bun",
   },
 });

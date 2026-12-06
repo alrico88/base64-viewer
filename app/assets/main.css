@@ -1,20 +1,10 @@
 @import "tailwindcss";
-@plugin "daisyui";
-
-/* Classes inside Pug #[...] interpolations (TheCredits.vue) are not detected by the scanner */
-@source inline("link link-primary ml-1");
+@import "@nuxt/ui";
 
 @theme {
-  --font-sans: "Fira Sans";
+  --font-sans: "Fira Sans", sans-serif;
 }
 
-@layer components {
-  .cm-editor {
-    @apply textarea p-0 w-full;
-  }
-}
-
-.icon {
-  vertical-align: middle;
-  transform: translateY(-5%);
+.cm-editor {
+  @apply h-full w-full rounded-md ring ring-inset ring-accented;
 }

@@ -4,7 +4,7 @@
     image-result.mx-auto(:url="url")
   template(v-else)
     .flex.h-full.w-full.items-center.justify-center
-      .font-bold.text-lg Please enter a Base64 string first
+      .font-bold.text-lg.text-highlighted Please enter a Base64 string first
 </template>
 
 <script setup lang="ts">

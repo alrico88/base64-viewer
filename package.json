@@ -10,23 +10,21 @@
     "start": "bun .output/server/index.mjs"
   },
   "dependencies": {
+    "@nuxt/ui": "^4.13.1",
     "@sindresorhus/is": "^8.1.0",
     "@vueuse/core": "^15.1.0",
     "@vueuse/nuxt": "^15.1.0",
     "codemirror": "^6.0.2",
-    "daisyui": "^5.8.3",
     "file-saver": "^2.0.5",
     "nuxt-umami": "^3.2.1",
     "promise-file-reader": "^1.0.3",
     "vue-codemirror": "^6.1.1"
   },
   "devDependencies": {
-    "@iconify-json/bi": "^1.2.7",
-    "@nuxt/fonts": "^1.2.2",
-    "@nuxt/icon": "^2.6.5",
+    "@iconify-json/lucide": "^1.2.164",
+    "@iconify-json/simple-icons": "^1.2.105",
     "@nuxtjs/sitemap": "^9.3.0",
     "@prettier/plugin-pug": "^3.6.0",
-    "@tailwindcss/vite": "^4.3.5",
     "@types/file-saver": "^2.0.7",
     "@vue/eslint-config-prettier": "^10.2.0",
     "@vue/eslint-config-typescript": "^14.9.0",
@@ -39,7 +37,6 @@
     "prettier": "^3.10.2",
     "prettier-plugin-pug": "1.0.0-alpha.8",
     "pug": "^3.0.4",
-    "sass": "^1.108.2",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3"
   }

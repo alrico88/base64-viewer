@@ -13,7 +13,7 @@ RUN bun install --frozen-lockfile
 FROM dependency-base AS production-base
 
 COPY . .
-RUN bun --bun run build
+RUN NITRO_PRESET=bun bun --bun run build
 
 FROM $BUN_VERSION AS production
 

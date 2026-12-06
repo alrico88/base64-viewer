@@ -3,7 +3,9 @@
   template(v-if="imgIsLoaded")
     image-result.mx-auto(:url="url")
   template(v-if="!imgIsLoaded")
-    .border-dash.h-full.w-full(@click="openFileDialog")
+    .h-full.w-full.cursor-pointer.rounded-lg.border-2.border-dashed.border-accented(
+      @click="openFileDialog"
+    )
       .flex.justify-center.h-full.items-center
         input.hidden(
           aria-hidden,
@@ -12,7 +14,7 @@
           @change="onFileChange",
           accept="image/*"
         )
-        .text-lg.font-bold {{ placeholderText }}
+        .text-lg.font-bold.text-highlighted {{ placeholderText }}
 </template>
 
 <script setup lang="ts">
@@ -64,9 +66,3 @@ const placeholderText = computed(() => {
     : "Drag an image here to encode or click here to load a file";
 });
 </script>
-
-<style lang="scss" scoped>
-.border-dash {
-  border: 3px dashed rgba(0, 0, 0, 0.233);
-}
-</style>
