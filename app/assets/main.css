@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@theme {
+  --font-sans: "Fira Sans", sans-serif;
+}
+
+.cm-editor {
+  @apply h-full w-full rounded-md ring ring-inset ring-accented;
+}

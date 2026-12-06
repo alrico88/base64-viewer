@@ -1,9 +1,8 @@
 <template lang="pug">
 root-layout
   template(#sidebar)
-    form.form
-      fieldset.fieldset.mb-2
-        label.text-base(for="image-string") Paste the Base64 string:
+    form
+      u-form-field.mb-4(label="Paste the Base64 string:", name="image-string")
         div(:style="inputStyle")
           codemirror#image-string(
             v-model="text",
@@ -11,12 +10,20 @@ root-layout
             :style="inputStyle"
           )
       .flex.flex-wrap.gap-2
-        button.btn.btn-primary(
-          @click="download",
-          type="button",
-          :disabled="btnDisabled"
-        ) #[icon(name="bi:download")] Download image
-        button.btn(@click="clearInput", type="button", :disabled="btnDisabled") #[icon(name="material-symbols:clear-all")] Clear field
+        u-button(
+          icon="i-lucide-download",
+          label="Download image",
+          :disabled="btnDisabled",
+          @click="download"
+        )
+        u-button(
+          icon="i-lucide-eraser",
+          label="Clear field",
+          color="neutral",
+          variant="outline",
+          :disabled="btnDisabled",
+          @click="clearInput"
+        )
   template(#image)
     image-decoder(:text="text", :url="url")
 </template>

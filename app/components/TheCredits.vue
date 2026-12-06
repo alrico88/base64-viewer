@@ -1,11 +1,23 @@
 <template lang="pug">
-hr.my-2
-footer.pb-2
+u-separator.my-2
+footer.pb-2.text-sm
   .flex.flex-col.gap-2
-    .flex.gap-2.items-center.flex-wrap.justify-between
-      div #[icon(name="bi:person")] Made by #[nuxt-link.link.link-primary.ml-1(:to="siteLink", target="_blank") Alberto Rico]
-      div #[icon(name="bi:github")] Source code available on #[nuxt-link.link.link-primary.ml-1(:to="repoLink", target="_blank") Github]
-    div #[icon(name="bx:coffee-togo")] Found it useful? #[nuxt-link.link.link-primary(:to="supportLink", target="_blank") Support me]
+    .flex.gap-2.flex-wrap.justify-between
+      div
+        u-icon.align-middle.mr-1(name="i-lucide-user")
+        | Made by
+        |
+        u-link.text-primary(:to="siteLink", target="_blank") Alberto Rico
+      div
+        u-icon.align-middle.mr-1(name="i-simple-icons-github")
+        | Source code available on
+        |
+        u-link.text-primary(:to="repoLink", target="_blank") Github
+    div
+      u-icon.align-middle.mr-1(name="i-lucide-coffee")
+      | Found it useful?
+      |
+      u-link.text-primary(:to="supportLink", target="_blank") Support me
 </template>
 
 <script setup lang="ts">
