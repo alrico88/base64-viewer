@@ -13,6 +13,7 @@ dist
 *.tmp
 *.log
 *.lock
+!bun.lock
 
 .vscode
 .idea

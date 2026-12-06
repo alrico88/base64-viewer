@@ -6,15 +6,15 @@ Built using Vue 3, Nuxt and Typescript.
 
 ## Project setup
 ```
-pnpm install --shamefully-hoist
+bun install
 ```
 
 ### Compiles and hot-reloads for development
 ```
-pnpm run dev
+bun run dev
 ```
 
 ### Compiles and minifies for production
 ```
-pnpm run build
+bun run build
 ```

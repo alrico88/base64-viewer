@@ -2,12 +2,12 @@
   "name": "base64-viewer",
   "version": "2.1.2",
   "private": true,
-  "packageManager": "pnpm@10.34.9",
+  "packageManager": "bun@1.4.5",
   "scripts": {
     "dev": "nuxi dev",
     "build": "nuxi build",
     "generate": "nuxi generate",
-    "start": "node .output/server/index.mjs"
+    "start": "bun .output/server/index.mjs"
   },
   "dependencies": {
     "@sindresorhus/is": "^7.1.0",

@@ -40,6 +40,6 @@ export default defineNuxtConfig({
     class: "icon",
   },
   nitro: {
-    preset: "node-server",
+    preset: "bun",
   },
 });

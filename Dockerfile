@@ -1,29 +1,21 @@
 # syntax = docker/dockerfile:1.2.1
 
-ARG NODE_VERSION=node:24.9.0-alpine
+ARG BUN_VERSION=oven/bun:1.4.5-alpine
 
-FROM $NODE_VERSION AS dependency-base
+FROM $BUN_VERSION AS dependency-base
 
-RUN corepack enable
-
-# create destination directory
-RUN mkdir -p /app
 WORKDIR /app
 
 # copy the app, note .dockerignore
-COPY package.json .
-COPY pnpm-lock.yaml .
-COPY .npmrc .
-RUN pnpm install --frozen-lockfile
+COPY package.json bun.lock ./
+RUN bun install --frozen-lockfile
 
 FROM dependency-base AS production-base
 
-# build will also take care of building
-# if necessary
 COPY . .
-RUN pnpm run build
+RUN bun --bun run build
 
-FROM $NODE_VERSION AS production
+FROM $BUN_VERSION AS production
 
 COPY --from=production-base /app/.output /app/.output
 
@@ -33,5 +25,7 @@ ENV NUXT_HOST=0.0.0.0
 # Run in production mode
 ENV NODE_ENV=production
 
+EXPOSE 3000
+
 # start the app
-CMD [ "node", "/app/.output/server/index.mjs" ]
+CMD [ "bun", "/app/.output/server/index.mjs" ]
