@@ -6,7 +6,7 @@ import {
 import prettierConfig from "@vue/eslint-config-prettier";
 
 export default defineConfigWithVueTs(
-  { ignores: [".nuxt/**", ".output/**", "dist/**", "node_modules/**"] },
+  { ignores: [".nuxt/**", ".output/**", "dist/**"] },
   pluginVue.configs["flat/essential"],
   vueTsConfigs.recommended,
   prettierConfig,

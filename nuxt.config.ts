@@ -28,10 +28,6 @@ export default defineNuxtConfig({
   site: {
     url: "https://base64-viewer.alrico.dev",
   },
-  nitro: {
-    // Emit /encode.html instead of /encode/index.html so static hosts serve /encode
-    prerender: { autoSubfolderIndex: false },
-  },
   umami: {
     host: "https://stats.alrico.es",
     id: "7b46be40-d0ab-45b8-9889-d2b83d2be255",
