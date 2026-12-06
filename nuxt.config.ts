@@ -1,3 +1,5 @@
+import tailwindcss from "@tailwindcss/vite";
+
 export default defineNuxtConfig({
   app: {
     head: {
@@ -10,14 +12,16 @@ export default defineNuxtConfig({
       ],
     },
   },
-  css: ["~/assets/main.scss"],
+  css: ["~/assets/main.css"],
+  vite: {
+    plugins: [tailwindcss()],
+  },
   modules: [
     "@nuxt/fonts",
     "@nuxt/icon",
     "@vueuse/nuxt",
     "@nuxtjs/sitemap",
     "nuxt-umami",
-    "@nuxtjs/tailwindcss",
   ],
   fonts: {
     families: [

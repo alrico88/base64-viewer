@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* Classes inside Pug #[...] interpolations (TheCredits.vue) are not detected by the scanner */
+@source inline("link link-primary ml-1");
+
+@theme {
+  --font-sans: "Fira Sans";
+}
+
+@layer components {
+  .cm-editor {
+    @apply textarea p-0 w-full;
+  }
+}
+
+.icon {
+  vertical-align: middle;
+  transform: translateY(-5%);
+}
