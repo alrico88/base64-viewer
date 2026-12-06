@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "nuxi dev",
     "build": "nuxi build",
-    "generate": "nuxi generate",
+    "generate": "nuxi generate --preset static",
     "start": "bun .output/server/index.mjs"
   },
   "dependencies": {
