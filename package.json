@@ -2,6 +2,7 @@
   "name": "base64-viewer",
   "version": "2.1.1",
   "private": true,
+  "packageManager": "pnpm@10.34.9",
   "scripts": {
     "dev": "nuxi dev",
     "build": "nuxi build",
