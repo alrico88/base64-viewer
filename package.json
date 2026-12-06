@@ -1,6 +1,6 @@
 {
   "name": "base64-viewer",
-  "version": "2.1.2",
+  "version": "3.0.0",
   "private": true,
   "packageManager": "bun@1.4.5",
   "scripts": {
