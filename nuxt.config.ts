@@ -33,7 +33,7 @@ export default defineNuxtConfig({
   },
   umami: {
     host: "https://stats.alrico.es",
-    id: "",
+    id: "7b46be40-d0ab-45b8-9889-d2b83d2be255",
     ignoreLocalhost: true,
   },
   icon: {
